@@ -46,7 +46,7 @@ class AboutActivity : BaseActivity<ActivityAboutBinding>() {
      * —— 那个 key 本来就会随 conf.php 下发（自更新接口要用），放在这里不会多泄露什么。
      */
     private val statsUrl =
-        "https://service.houlangs.cn/c001apk/stats.php"
+        "https://akarin.app/service/c001apk/stats.php"
 
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
@@ -250,7 +250,7 @@ class AboutActivity : BaseActivity<ActivityAboutBinding>() {
         ) { UpdateChecker.openExternal(this, repoUrl) }
 
         // 装机量统计页。走 openLink 而不是 openExternal：它要遵守用户在设置里选的
-        // 「外部浏览器 / 应用内 WebView」；域名是自家的（*.houlangs.cn 在白名单里），
+        // 「外部浏览器 / 应用内 WebView」；域名是自家的（*.akarin.app 在白名单里），
         // 所以不会触发风险提示或外跳确认。
         addLink(
             binding.groupFeedback,
