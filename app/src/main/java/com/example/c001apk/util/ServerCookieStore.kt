@@ -18,7 +18,7 @@ import okhttp3.Response
  *
  * ## 作用域
  *
- * ⚠️ **只发给自家域名**（`*.houlangs.cn`）✓
+ * ⚠️ **只发给自家域名**（`*.akarin.app`）✓
  * 绝不发给酷安 ✗ —— 那是别人的服务器，会把我们的标记泄漏出去 ✗
  *
  * ## 存多久
@@ -40,7 +40,7 @@ object ServerCookieStore {
     private const val PREF_KEY = "server_cookies"
 
     /** 自家域名后缀（只对这些 host 生效 ✓） */
-    private val HOST_SUFFIX = listOf("houlangs.cn", "houlangs.com")
+    private val HOST_SUFFIX = listOf("akarin.app")
 
     /**
      * 内存缓存：`name=value; name2=value2`（按 host 分不必要 —— 只有自家域名 ✓）

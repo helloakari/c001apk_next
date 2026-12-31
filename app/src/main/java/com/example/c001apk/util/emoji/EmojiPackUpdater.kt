@@ -37,7 +37,7 @@ import java.util.concurrent.TimeUnit
  * is only replaced after the archive's size and SHA-256 match and every file extracts cleanly.
  */
 internal object EmojiPackUpdater : Application.ActivityLifecycleCallbacks {
-    private const val ENDPOINT = "https://service.houlangs.cn/c001apk/emojipack/stable.json"
+    private const val ENDPOINT = "https://akarin.app/service/c001apk/emojipack/stable.json"
 
     sealed interface State {
         data object Idle : State

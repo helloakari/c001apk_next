@@ -101,7 +101,7 @@ internal class ReportHttpTransport(
     }
 
     companion object {
-        const val URL = "https://service.houlangs.cn/c001apk/report/"
+        const val URL = "https://akarin.app/service/c001apk/report/"
         const val MAX_RESPONSE_BYTES = 64 * 1024L
     }
 }
